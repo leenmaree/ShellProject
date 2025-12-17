@@ -1,0 +1,4 @@
+Name:Cetirizine,Quantity:75,Expiry Date:2025-08-20,Price:3,Category:Antihistamine,
+Name:Achamol,Quantity:30,Expiry Date:2025-12-09,Price:4,Category:lll,
+Name:ogmeen,Quantity:23,Expiry Date:2025-06-09,Price:12,Category:www,
+Name:Amoxicillin,Quantity:40,Expiry Date:2025-12-01,Price:5,Category:Antibiotic,

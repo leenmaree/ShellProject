@@ -1,0 +1,3 @@
+Achamol,10
+ogmeen,5
+Amoxicillin,10

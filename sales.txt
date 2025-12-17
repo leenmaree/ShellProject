@@ -1,0 +1,3 @@
+Date : 2025-05-01, Medicine Name :Achamol, Quantity :10, Total price :40
+Date : 2025-05-01, Medicine Name :ogmeen, Quantity :5, Total price :60
+Date : 2024-05-01, Medicine Name :Amoxicillin, Quantity :10, Total price :50

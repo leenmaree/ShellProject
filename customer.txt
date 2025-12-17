@@ -1,0 +1,3 @@
+Customer's name: leen, Contact: 123, Medicine Name: Achamol, Quanity bought: 10
+Customer's name: sarah, Contact: 124, Medicine Name: ogmeen, Quanity bought: 5
+Customer's name: Ahmad, Contact: 567, Medicine Name: Amoxicillin, Quanity bought: 10
